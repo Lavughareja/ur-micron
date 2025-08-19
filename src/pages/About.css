@@ -1,0 +1,90 @@
+.about {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.about h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  border-left: 5px solid #0b7dda;
+  padding-left: 10px;
+}
+
+.about h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0b7dda;
+  margin-bottom: 15px;
+}
+
+.about-intro p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.materials ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.materials ul li {
+  background: #f8f9fa;
+  border-left: 4px solid #0b7dda;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+.materials ul li:hover {
+  background: #e9f3ff;
+}
+
+.materials strong {
+  color: #222;
+}
+
+.about-values p {
+  font-size: 1rem;
+  background: #f0f9ff;
+  border-left: 4px solid #0b7dda;
+  padding: 12px 15px;
+  margin-top: 10px;
+}
+
+strong {
+  font-weight: 600;
+  color: #0b5fab;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .about {
+    padding: 30px 15px;
+  }
+
+  .about h2 {
+    font-size: 1.6rem;
+  }
+
+  .about h3 {
+    font-size: 1.2rem;
+  }
+
+  .materials ul li {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+
+  .about-intro p,
+  .about-values p {
+    font-size: 0.95rem;
+  }
+}
