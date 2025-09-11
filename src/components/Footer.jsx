@@ -2,6 +2,8 @@ import React from "react";
 import "./Footer.css";
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <footer className="site-footer">
       <div className="footer-container">
@@ -30,30 +32,30 @@ export default function Footer() {
           <h4>CONTACT</h4>
           <ul className="contact-list">
             <li>
-  <div
-      style={{
-        position: "relative",
-        width: "100%",
-        height: 0,
-        paddingBottom: "56.25%", // keeps 16:9 ratio
-      }}
-    >
-      <iframe
-        src="https://www.google.com/maps?q=2RH9+863,+Bahadurgadh,+Gujarat+363670&output=embed"
-        style={{
-          position: "absolute",
-          top: 0,
-          left: 0,
-          width: "100%",
-          height: "100%",
-          border: 0,
-        }}
-        allowFullScreen
-        loading="lazy"
-        referrerPolicy="no-referrer-when-downgrade"
-        title="Google Maps Location"
-      ></iframe>
-    </div>
+              <div
+                style={{
+                  position: "relative",
+                  width: "100%",
+                  height: 0,
+                  paddingBottom: "56.25%", // keeps 16:9 ratio
+                }}
+              >
+                <iframe
+                  src="https://www.google.com/maps?q=2RH9+863,+Bahadurgadh,+Gujarat+363670&output=embed"
+                  style={{
+                    position: "absolute",
+                    top: 0,
+                    left: 0,
+                    width: "100%",
+                    height: "100%",
+                    border: 0,
+                  }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Google Maps Location"
+                ></iframe>
+              </div>
 
             </li>
             {/* <li>
@@ -84,7 +86,7 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        © 2025 Copyright:{" "}
+        ©  {currentYear} Copyright:{" "}
         <a
           href="https://urmicron.com"
           target="_blank"
