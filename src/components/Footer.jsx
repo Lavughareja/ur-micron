@@ -92,7 +92,7 @@ export default function Footer() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          urmicron.com lav
+          urmicron.com
         </a>
       </div>
     </footer>
